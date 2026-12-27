@@ -1,17 +1,23 @@
-body
-{
-    font-family: "Segoe UI",sans-serif;
+body {
+    font-family: "Segoe UI", sans-serif;
     background-color: #f4f4f4;
     color: #333;
     margin: 0;
     padding: 0;
 }
 
-div
+/* Header Section */
+.container 
 {
     max-width: 900px;
     margin: auto;
     padding: 32px;
+}
+
+
+div {
+    max-width: 900px;
+    margin: auto;
 }
 
 h1 {
@@ -24,6 +30,8 @@ h1 {
 p {
     font-size: 20px;
     text-align: center;
+    line-height: 1.6;
+    margin-bottom: 0;
 }
 
 .img {
@@ -38,4 +46,57 @@ p {
     margin-left: auto;
     margin-right: auto;
     box-shadow: 0 5px 20px 0 rgba(0, 0, 0, 0.25);
+}
+
+/* About Section */
+.abo {
+    text-align: left;
+    font-size: 18px;
+}
+
+a {
+    color: blue;
+    text-decoration: none;
+}
+
+.education {
+    margin-top: 32px;
+}
+
+.edu-card {
+    background: #f0f2f5;
+    border: 1px solid #d9dfe7;
+    border-radius: 18px;
+    padding: 22px 26px;
+    margin-bottom: 16px;
+}
+
+.edu-card h3 {
+    margin: 8px 0;
+    font-size: 20px;
+}
+
+.edu-card p {
+    text-align: left;
+    font-size: 16px;
+    margin: 4px 0;
+}
+
+.edu-card .year {
+    color: #0055d4;
+    font-size: 14px;
+    font-weight: bold;
+    letter-spacing: 2px;
+}
+
+.score {
+    display: inline-block;
+    background-color: #e0ebff;
+    color: #0055d4;
+    border: 1px solid #bfd3ff;
+    border-radius: 20px;
+    padding: 5px 14px;
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 10px;
 }
