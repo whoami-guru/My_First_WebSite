@@ -1,138 +1,133 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio of Guruprasath, a Computer Science and Engineering student.">
     <title>Guruprasath | Portfolio</title>
+
     <link rel="icon" href="images/icon.png">
     <link rel="stylesheet" href="style.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.min.css">
 </head>
 
 <body>
     <div class="container">
-        <!--Header Section-->
-        <h1>Guruprasath</h1>
-        <p>Student • Designer • Developer</p>
-        <br>
-        <img src="images/Profile.png" alt="Profile img" title="Guruprasath" class="img">
+        <header class="site-header">
+            <h1>Guruprasath</h1>
+            <p class="tagline">Student • Designer • Developer</p>
+            <img src="images/Profile.png" alt="Portrait of Guruprasath" title="Guruprasath" class="profile-image">
+        </header>
 
-        <!--About Section-->
-        <h2>About me</h2>
-        <p class="abo">Hi, I'm Guruprasath, a Computer Science and Engineering student at <a href="https://sethu.ac.in/"
-                target="_blank">SIT</a> (Sethu Institute of Technology). I'm a tech enthusiast who enjoys building
-            things on the web. I’m currently exploring Linux distributions, web technologies, and programming, and
-            working on personal projects like this site. </p>
+        <main>
+            <section id="about" aria-labelledby="about-heading">
+                <h2 id="about-heading">About Me</h2>
+                <p class="about-text">
+                    Hi, I'm Guruprasath, a Computer Science and Engineering student at
+                    <a href="https://sethu.ac.in/" target="_blank" rel="noopener noreferrer">SIT</a>
+                    (Sethu Institute of Technology). I'm a tech enthusiast who enjoys building
+                    things on the web. I’m currently exploring Linux distributions, web technologies,
+                    and programming, and working on personal projects like this site.
+                </p>
+            </section>
 
-        <!-- Education Section -->
-        <section class="education">
-            <h2>Education</h2>
+            <section class="education" id="education" aria-labelledby="education-heading">
+                <h2 id="education-heading">Education</h2>
 
-            <div class="edu-card current">
-                <p class="year">2025 - 2029</p>
-                <h3>Bachelor of Engineering (B.E.)</h3>
-                <p>Computer Science and Engineering</p>
-                <p>Sethu Institute of Technology</p>
-                <span class="score">CGPA: 9.23</span>
-            </div>
+                <article class="edu-card current">
+                    <p class="year">2025 - 2029</p>
+                    <h3>Bachelor of Engineering (B.E.)</h3>
+                    <p>Computer Science and Engineering</p>
+                    <p>Sethu Institute of Technology</p>
+                    <span class="score">CGPA: 9.23</span>
+                </article>
 
-            <div class="edu-card">
-                <p class="year">2023 - 2025</p>
-                <h3>HSC</h3>
-                <p>Setupati Higher Secondary School</p>
-                <span class="score">Score: 85.33%</span>
-            </div>
+                <article class="edu-card">
+                    <p class="year">2023 - 2025</p>
+                    <h3>HSC</h3>
+                    <p>Setupati Higher Secondary School</p>
+                    <span class="score">Score: 85.33%</span>
+                </article>
 
-            <div class="edu-card">
-                <p class="year">2022 - 2023</p>
-                <h3>SSLC</h3>
-                <p>Govt High School Ayyanpapakudi</p>
-                <span class="score">Score: 91.6%</span>
-            </div>
-        </section>
-        <!--Connect With Me-->
-        <h2>Connect With Me</h2>
-        <div class="socials">
-            <ul>
-                <li><a href="https://www.linkedin.com/in/guruprasath-r-s-595a0b3a8/" target="_blank"><i
-                            class="fab fa-linkedin"></i>LinkedIn</a></li>
-                <li><a href="https://github.com/whoami-guru" target="_blank"><i 
-                            class="fab fa-github"></i>GitHub</a></li>
-                <li><a href="https://www.instagram.com/_itz___me___guru_/" target="_blank"><i
-                            class="fab fa-instagram"></i>Instagram</a></li>
-                <li><a href="https://www.facebook.com/saravanan.guru.1232" target="_blank"><i
-                            class="fab fa-facebook"></i>Facebook</a></li>
-            </ul>
-        </div>
-        <!--Skills Secction-->
-        <h2>Skills</h2>
-        <div class="skills">
-            <ul>
-                <li><i class="devicon-photoshop-plain"></i> Photoshop</li>
-                <li><i class="devicon-cplusplus-plain"></i> C & C++</li>
-                <li><i class="fa-solid fa-file-word"></i> Word</li>
-                <li><i class="fa-solid fa-file-excel"></i> Excel</li>
-                <li><i class="fa-solid fa-file-powerpoint"></i> Powerpoint</li>
-                <li><i class="fab fa-microsoft"></i> Windows</li>
-                <li><i class="fab fa-linux"></i> Linux</li>
-                <li><i class="fab fa-python"></i> Python</li>
-                <li><i class="devicon-mysql-plain"></i> MySQL</li>
-                <li><i class="fab fa-html5"></i> HTML5</li>
-                <li><i class="fab fa-css3-alt"></i> CSS3</li>
-                <li><i class="fab fa-git-alt"></i> Git</li>
-                <li><i class="devicon-mongodb-plain"></i> MongoDB</li>
-                <li><i class="fab fa-java"></i> Java</li>
-                <li><i class="fab fa-js"></i> JavaScript</li>
-            </ul>
-        </div>
-        <!-- Contact Section -->
-        <h2>Get In Touch</h2>
-        <p>"Have a question or want to collaborate? Feel free to reach out!"</p>
-        <br>
-        <div class="contact">
+                <article class="edu-card">
+                    <p class="year">2022 - 2023</p>
+                    <h3>SSLC</h3>
+                    <p>Govt High School Ayyanpapakudi</p>
+                    <span class="score">Score: 91.6%</span>
+                </article>
+            </section>
 
-            <a href="mailto:guruprasathsg74@gmail.com">
-            <div class="contact-item">
-                <i class="fa-solid fa-envelope"></i>
-                <div>
-                    <h3>Email</h3>
-                    <a href="mailto:guruprasathsg74@gmail.com">
-                        guruprasathsg74@gmail.com
+            <section id="connect" aria-labelledby="connect-heading">
+                <h2 id="connect-heading">Connect With Me</h2>
+                <div class="socials">
+                    <ul>
+                        <li><a href="https://www.linkedin.com/in/guruprasath-r-s-595a0b3a8/" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin" aria-hidden="true"></i>LinkedIn</a></li>
+                        <li><a href="https://github.com/whoami-guru" target="_blank" rel="noopener noreferrer"><i class="fab fa-github" aria-hidden="true"></i>GitHub</a></li>
+                        <li><a href="https://www.instagram.com/_itz___me___guru_/" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram" aria-hidden="true"></i>Instagram</a></li>
+                        <li><a href="https://www.facebook.com/saravanan.guru.1232" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook" aria-hidden="true"></i>Facebook</a></li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="skills" aria-labelledby="skills-heading">
+                <h2 id="skills-heading">Skills</h2>
+                <div class="skills">
+                    <ul>
+                        <li><i class="devicon-photoshop-plain" aria-hidden="true"></i>Photoshop</li>
+                        <li><i class="devicon-cplusplus-plain" aria-hidden="true"></i>C &amp; C++</li>
+                        <li><i class="fa-solid fa-file-word" aria-hidden="true"></i>Word</li>
+                        <li><i class="fa-solid fa-file-excel" aria-hidden="true"></i>Excel</li>
+                        <li><i class="fa-solid fa-file-powerpoint" aria-hidden="true"></i>PowerPoint</li>
+                        <li><i class="fab fa-microsoft" aria-hidden="true"></i>Windows</li>
+                        <li><i class="fab fa-linux" aria-hidden="true"></i>Linux</li>
+                        <li><i class="fab fa-python" aria-hidden="true"></i>Python</li>
+                        <li><i class="devicon-mysql-plain" aria-hidden="true"></i>MySQL</li>
+                        <li><i class="fab fa-html5" aria-hidden="true"></i>HTML5</li>
+                        <li><i class="fab fa-css3-alt" aria-hidden="true"></i>CSS3</li>
+                        <li><i class="fab fa-git-alt" aria-hidden="true"></i>Git</li>
+                        <li><i class="devicon-mongodb-plain" aria-hidden="true"></i>MongoDB</li>
+                        <li><i class="fab fa-java" aria-hidden="true"></i>Java</li>
+                        <li><i class="fab fa-js" aria-hidden="true"></i>JavaScript</li>
+                    </ul>
+                </div>
+            </section>
+
+            <section id="contact" aria-labelledby="contact-heading">
+                <h2 id="contact-heading">Get In Touch</h2>
+                <p class="contact-intro">Have a question or want to collaborate? Feel free to reach out!</p>
+
+                <div class="contact">
+                    <a class="contact-item" href="mailto:guruprasathsg74@gmail.com">
+                        <i class="fa-solid fa-envelope" aria-hidden="true"></i>
+                        <span>
+                            <strong>Email</strong>
+                            <span class="contact-detail">guruprasathsg74@gmail.com</span>
+                        </span>
+                    </a>
+
+                    <a class="contact-item" href="tel:+919042459325">
+                        <i class="fa-solid fa-phone" aria-hidden="true"></i>
+                        <span>
+                            <strong>Phone</strong>
+                            <span class="contact-detail">+91 90424 59325</span>
+                        </span>
+                    </a>
+
+                    <a class="contact-item" href="https://wa.me/919042459325" target="_blank" rel="noopener noreferrer">
+                        <i class="fa-brands fa-whatsapp" aria-hidden="true"></i>
+                        <span>
+                            <strong>WhatsApp</strong>
+                            <span class="contact-detail">Chat with me</span>
+                        </span>
                     </a>
                 </div>
-            </div>
-            </a>
+            </section>
+        </main>
 
-            <a href="tel:+919042459325">
-            <div class="contact-item">
-                <i class="fa-solid fa-phone"></i>
-                <div>
-                    <h3>Phone</h3>
-                    <a href="tel:+919042459325">
-                        +91 90424 59325
-                    </a>
-                </div>
-            </div>
-            </a>
-
-            <a href="https://wa.me/919042459325" target="_blank">
-            <div class="contact-item">
-                <i class="fa-brands fa-whatsapp"></i>
-                <div>
-                    <h3>Whatsapp</h3>
-                    <a href="https://wa.me/919042459325" target="_blank">
-                        Chat with me
-                    </a>
-                </div>
-            </div>
-            </a>
-
-        </div>
+        <footer class="site-footer">
+            <p>&copy; 2026 Guruprasath. All rights reserved.</p>
+        </footer>
     </div>
-
 </body>
-
 </html>

@@ -1,26 +1,27 @@
 # Guruprasath R S | Personal Portfolio
 
-A simple, resume-style personal portfolio website built using only HTML and CSS. This project showcases my education, technical skills, projects, certificates, and contact details.
-
-## Preview
-
-Open `index.html` in your browser to view the portfolio.
+A personal portfolio landing page built with HTML5 and CSS3. It introduces me, presents my education and skills, and provides links to my social profiles and contact methods.
 
 ## Technologies Used
 
-- **HTML5** – Page structure, content, images, and links
-- **CSS3** – Styling, layout, colors, and responsive design
+- **HTML5** – Semantic page structure and content
+- **CSS3** – Styling, Flexbox, CSS Grid, and responsive layouts
+- **Font Awesome** – Social and interface icons
+- **Devicon** – Technology icons
 
-No JavaScript, frameworks, or backend are required.
+No JavaScript, frontend framework, or backend is required.
 
 ## Features
 
-- Profile photo with a circular border and shadow
-- About Me and Education sections
+- Personal introduction and profile image
+- Education history and academic scores
 - Technical skills displayed as badges
-- Project descriptions and certificates
-- LinkedIn, GitHub, and email links
-- Responsive layout for desktop and mobile screens
+- LinkedIn, GitHub, Instagram, and Facebook links
+- Email, phone, and WhatsApp contact links
+- Semantic HTML structure using `header`, `main`, `section`, `article`, and `footer`
+- Flexbox layouts for skills and social links
+- CSS Grid layout for contact cards
+- Responsive design for desktop, tablet, and mobile screens
 
 ## Project Structure
 
@@ -30,32 +31,34 @@ My-Portfolio/
 ├── style.css
 ├── README.md
 └── images/
-    └── icon.png
-    └── profile.png
+    ├── icon.png
+    └── Profile.png
 ```
 
 ## How to Run Locally
 
-1. Download or clone this repository.
-2. Open the project folder.
-3. Make sure the profile photo is saved as `images/profile.png`.
-4. Open `index.html` in your browser.
+1. Download or clone the project.
+2. Keep your image files in the `images` folder using these exact names:
+   - `icon.png`
+   - `Profile.png`
+3. Open `index.html` in a web browser.
 
-If you use VS Code with the Live Server extension, you can also right-click `index.html` and select **Open with Live Server**.
+You can also open `index.html` with the **Live Server** extension in Visual Studio Code.
 
 ## How to Customize
 
-- Edit `index.html` to change the name, introduction, education, skills, projects, and links.
-- Edit `style.css` to change colors, fonts, spacing, and layout.
-- Replace `images/profile.jpg` with your own photo.
+- Edit `index.html` to update your introduction, education, skills, and links.
+- Edit `style.css` to customize colors, typography, spacing, and layouts.
+- Replace `images/Profile.png` and `images/icon.png` with your own images while keeping the filenames unchanged.
 
 ## What I Learned
 
-- Using semantic HTML elements such as `header`, `main`, and `section`
-- Linking an external CSS stylesheet
-- Styling images, links, and text
-- Using Flexbox to arrange skills and social links
-- Using media queries to adapt the layout to smaller screens
+- Structuring a webpage with semantic HTML5 elements
+- Connecting an external CSS stylesheet
+- Creating layouts with CSS Flexbox and CSS Grid
+- Using media queries for responsive design
+- Styling images, links, cards, and text
+- Organizing a small website project
 
 ## Author
 
